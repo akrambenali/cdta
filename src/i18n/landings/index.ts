@@ -38,6 +38,14 @@ const landings: Partial<Record<ProductSlug, LandingDefinition>> = {
       ar: () => import("./qr-chief/ar").then((m) => m.default),
     },
   },
+  "qr-link": {
+    theme: { accent: "#4f46e5", soft: "#eef2ff", ink: "#1e1b4b" },
+    heroImage: { src: "/images/products/qr-link-catalogue.jpg", width: 1200, height: 800 },
+    content: {
+      fr: () => import("./qr-link/fr").then((m) => m.default),
+      ar: () => import("./qr-link/ar").then((m) => m.default),
+    },
+  },
   sdp: {
     theme: { accent: "#cc6200", soft: "#fff3e6", ink: "#0b2152" },
     logo: { src: "/images/landing/sdp/logo.png", width: 720, height: 244 },

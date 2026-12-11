@@ -232,6 +232,42 @@ const fr: Dictionary = {
         ],
       },
     },
+    "qr-link": {
+      title: "QR-Link — QR code et page boutique",
+      tagline: "Un QR code qui mène vers toute votre boutique",
+      shortDescription:
+        "Un QR code à imprimer qui ouvre une page à l'image de votre boutique : logo, boutique en ligne, réseaux sociaux, téléphone et adresse, modifiable même après impression.",
+      features: [
+        "Page boutique mobile : logo, description et couleur de la marque",
+        "Boutons vers la boutique en ligne et 10 réseaux sociaux",
+        "Téléphone et adresse avec itinéraire Google Maps",
+        "QR code avec logo au centre, export PNG et SVG",
+        "Lien court : informations modifiables après impression",
+      ],
+      priceLabel: "Sur devis",
+      priceNote: "Tarification selon le nombre de boutiques",
+      detail: {
+        intro:
+          "QR-Link crée en quelques minutes un QR code à imprimer et la page qu'il ouvre : votre logo, votre boutique en ligne, vos réseaux sociaux et vos coordonnées, réunis sur une page claire pensée pour le téléphone.",
+        benefits: [
+          {
+            title: "Un seul QR code pour tout",
+            description: "Boutique en ligne, Instagram, TikTok, WhatsApp, téléphone et adresse : vos clients trouvent tout en un scan.",
+          },
+          {
+            title: "Modifiable après impression",
+            description: "Le QR code pointe vers un lien court : changez un numéro ou un compte sans réimprimer vos supports.",
+          },
+          {
+            title: "Prêt à imprimer",
+            description: "Logo au centre du QR code, export PNG et SVG, planche d'impression de 3 à 15 cm.",
+          },
+        ],
+        forWho:
+          "Boutiques, commerces, restaurants, créateurs et marques qui veulent relier leurs supports imprimés à leur présence en ligne.",
+        includes: ["Accès au générateur", "Création des premières boutiques", "Accompagnement à la prise en main"],
+      },
+    },
     "qr-chief": {
       title: "QR-Chief — Générateur de QR codes",
       tagline: "Créez, personnalisez et partagez vos QR codes",
@@ -650,6 +686,7 @@ const fr: Dictionary = {
         { value: "keswa", label: "KESWA — Gestion de magasins de mode" },
         { value: "bouchli", label: "BOUCHLI — Gestion de boucheries" },
         { value: "qr-chief", label: "QR-Chief — Générateur de QR codes" },
+        { value: "qr-link", label: "QR-Link — QR code et page boutique" },
         { value: "tapsit-school", label: "TAPSIT School — Gestion scolaire" },
         { value: "vola", label: "Vôla — Gestion d'auto-école" },
         { value: "maqam", label: "MAQAM — Gestion hôtelière" },

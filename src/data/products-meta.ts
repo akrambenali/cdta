@@ -3,6 +3,7 @@ export type ProductSlug =
   | "keswa"
   | "bouchli"
   | "qr-chief"
+  | "qr-link"
   | "tapsit-school"
   | "vola"
   | "maqam"
@@ -13,6 +14,7 @@ export const productSlugs: ProductSlug[] = [
   "keswa",
   "bouchli",
   "qr-chief",
+  "qr-link",
   "tapsit-school",
   "vola",
   "maqam",
@@ -45,6 +47,12 @@ export const productsMeta: ProductMeta[] = [
   { slug: "keswa", icon: "shirt", image: "/images/products/keswa-catalogue.jpg", pdf: "/docs/keswa-brochure.pdf", featured: true },
   { slug: "bouchli", icon: "beef", image: "/images/products/bouchli-catalogue.jpg", pdf: "/docs/bouchli-brochure.pdf" },
   { slug: "qr-chief", icon: "qr-code", image: "/images/products/qr-chief.jpg", pdf: "/docs/qr-chief-brochure.pdf" },
+  {
+    slug: "qr-link",
+    icon: "qr-code",
+    image: "/images/products/qr-link-catalogue.jpg",
+    demoUrl: "https://qr-shop-green.vercel.app/shop.html?id=crxc2bx3",
+  },
   {
     slug: "tapsit-school",
     icon: "graduation-cap",
