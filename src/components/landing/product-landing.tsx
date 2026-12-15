@@ -84,6 +84,12 @@ import {
   LogIn,
   LogOut,
   Wrench,
+  FlaskConical,
+  HeartPulse,
+  MessageSquareText,
+  Pill,
+  Stethoscope,
+  Network,
   type LucideIcon,
 } from "lucide-react";
 import type { Locale } from "@/i18n/config";
@@ -170,6 +176,12 @@ const icons: Record<LandingIcon, LucideIcon> = {
   "log-out": LogOut,
   wrench: Wrench,
   concierge: ConciergeBell,
+  stethoscope: Stethoscope,
+  "heart-pulse": HeartPulse,
+  message: MessageSquareText,
+  pill: Pill,
+  flask: FlaskConical,
+  network: Network,
 };
 
 function LandingIconBadge({ name, className = "" }: { name: LandingIcon; className?: string }) {

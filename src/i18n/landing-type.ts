@@ -73,7 +73,13 @@ export type LandingIcon =
   | "log-in"
   | "log-out"
   | "wrench"
-  | "concierge";
+  | "concierge"
+  | "stethoscope"
+  | "heart-pulse"
+  | "message"
+  | "pill"
+  | "flask"
+  | "network";
 
 export interface LandingTheme {
   accent: string;

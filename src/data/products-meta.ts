@@ -4,6 +4,7 @@ export type ProductSlug =
   | "bouchli"
   | "qr-chief"
   | "qr-link"
+  | "etabib"
   | "tapsit-school"
   | "vola"
   | "maqam"
@@ -15,6 +16,7 @@ export const productSlugs: ProductSlug[] = [
   "bouchli",
   "qr-chief",
   "qr-link",
+  "etabib",
   "tapsit-school",
   "vola",
   "maqam",
@@ -29,7 +31,8 @@ type ProductIcon =
   | "graduation-cap"
   | "car"
   | "hotel"
-  | "plane";
+  | "plane"
+  | "stethoscope";
 
 interface ProductMeta {
   slug: ProductSlug;
@@ -52,6 +55,11 @@ export const productsMeta: ProductMeta[] = [
     icon: "qr-code",
     image: "/images/products/qr-link-catalogue.jpg",
     demoUrl: "https://qr-shop-green.vercel.app/shop.html?id=crxc2bx3",
+  },
+  {
+    slug: "etabib",
+    icon: "stethoscope",
+    image: "/images/products/etabib-catalogue.jpg",
   },
   {
     slug: "tapsit-school",

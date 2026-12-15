@@ -232,6 +232,33 @@ const fr: Dictionary = {
         ],
       },
     },
+    etabib: {
+      title: "eTabib — Gestion de cabinet médical",
+      tagline: "Le cabinet du médecin, organisé de l'accueil à l'ordonnance",
+      shortDescription:
+        "Logiciel de gestion de cabinet médical : salle d'attente, agenda, dossiers patients, consultation, ordonnances bilingues, examens, certificats, rappels WhatsApp et caisse. Fonctionne même sans Internet.",
+      features: [
+        "Salle d'attente, agenda et rendez-vous",
+        "Dossier patient complet avec alerte allergies",
+        "Consultation, ordonnance et encaissement sur un seul écran",
+        "Ordonnances, examens et certificats imprimés en A5 (FR/AR)",
+        "Rappels de rendez-vous par WhatsApp ou SMS",
+        "Fonctionne hors ligne, synchronisation en option",
+      ],
+      priceLabel: "Sur devis",
+      priceNote: "Tarification selon le nombre de postes et le mode d'installation",
+      detail: {
+        intro:
+          "eTabib est un logiciel simple et pratique pour gérer un cabinet médical en Algérie : de l'arrivée du patient en salle d'attente jusqu'à l'ordonnance imprimée et l'encaissement.",
+        benefits: [
+          { title: "Tout sur un écran", description: "Constantes, examen, diagnostic, ordonnance, encaissement et prochain rendez-vous dans une seule page." },
+          { title: "Pensé pour l'Algérie", description: "CNAS/CASNOS et n° Chifa, wilaya, ordonnances avec en-tête français et arabe, montants en DA." },
+          { title: "Sans dépendre d'Internet", description: "Fonctionne en local sur le PC du cabinet, avec synchronisation en ligne en option." },
+        ],
+        forWho: "Médecins généralistes et spécialistes, cabinets avec secrétariat.",
+        includes: ["Installation sur le PC du cabinet", "Personnalisation des documents imprimés", "Prise en main pour le médecin et la secrétaire"],
+      },
+    },
     "qr-link": {
       title: "QR-Link — QR code et page boutique",
       tagline: "Un QR code qui mène vers toute votre boutique",
@@ -687,6 +714,7 @@ const fr: Dictionary = {
         { value: "bouchli", label: "BOUCHLI — Gestion de boucheries" },
         { value: "qr-chief", label: "QR-Chief — Générateur de QR codes" },
         { value: "qr-link", label: "QR-Link — QR code et page boutique" },
+        { value: "etabib", label: "eTabib — Gestion de cabinet médical" },
         { value: "tapsit-school", label: "TAPSIT School — Gestion scolaire" },
         { value: "vola", label: "Vôla — Gestion d'auto-école" },
         { value: "maqam", label: "MAQAM — Gestion hôtelière" },

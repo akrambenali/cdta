@@ -17,6 +17,7 @@ import {
   Building2,
   MapPin,
   Sun,
+  Stethoscope,
   type LucideProps,
 } from "lucide-react";
 
@@ -39,6 +40,7 @@ export const iconMap = {
   "building-2": Building2,
   "map-pin": MapPin,
   sun: Sun,
+  stethoscope: Stethoscope,
 } as const;
 
 export type IconName = keyof typeof iconMap;

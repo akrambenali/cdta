@@ -38,6 +38,14 @@ const landings: Partial<Record<ProductSlug, LandingDefinition>> = {
       ar: () => import("./qr-chief/ar").then((m) => m.default),
     },
   },
+  etabib: {
+    theme: { accent: "#0d9488", soft: "#e6f4f2", ink: "#072522" },
+    heroImage: { src: "/images/products/etabib-catalogue.jpg", width: 1200, height: 800 },
+    content: {
+      fr: () => import("./etabib/fr").then((m) => m.default),
+      ar: () => import("./etabib/ar").then((m) => m.default),
+    },
+  },
   "qr-link": {
     theme: { accent: "#4f46e5", soft: "#eef2ff", ink: "#1e1b4b" },
     heroImage: { src: "/images/products/qr-link-catalogue.jpg", width: 1200, height: 800 },
