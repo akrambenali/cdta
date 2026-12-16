@@ -14,7 +14,7 @@ export default function NotFound() {
         <p className="mt-3 text-base leading-7 text-white/60">{fr.notFound.description}</p>
         <Link
           href="/fr"
-          className="mt-8 inline-flex items-center justify-center rounded-full bg-accent-500 px-6 py-3 text-sm font-semibold text-white hover:bg-accent-600"
+          className="mt-8 inline-flex items-center justify-center rounded-full bg-accent-400 px-6 py-3 text-sm font-semibold text-brand-950 hover:bg-accent-300"
         >
           {fr.notFound.cta}
         </Link>

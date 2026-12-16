@@ -3,7 +3,7 @@ import { isLocale, locales } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { ogSize, renderOgImage } from "@/lib/og";
 
-export const alt = "CDTA";
+export const alt = "DZign Studio";
 export const size = ogSize;
 export const contentType = "image/png";
 

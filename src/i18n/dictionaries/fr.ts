@@ -2,9 +2,9 @@ import type { Dictionary } from "../dictionary-type";
 
 const fr: Dictionary = {
   meta: {
-    siteName: "CDTA",
+    siteName: "DZign Studio",
     tagline: "Conseil & Développement en Transformation Digitale",
-    defaultTitle: "CDTA — Transformation digitale en Algérie",
+    defaultTitle: "DZign Studio — Transformation digitale en Algérie",
     defaultDescription:
       "Logiciels de gestion, sites e-commerce et accompagnement en transformation digitale pour les PME et entrepreneurs en Algérie. 10 ans d'expérience, solutions clé en main.",
   },

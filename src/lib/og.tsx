@@ -41,8 +41,8 @@ export async function renderOgImage({
   image,
   imageAspect = 3 / 2,
   rtl,
-  background = "#0f211d",
-  accent = "#34d399",
+  background = "#002122",
+  accent = "#fe9505",
 }: {
   title: string;
   subtitle: string;
@@ -54,7 +54,10 @@ export async function renderOgImage({
   accent?: string;
 }) {
   const [bold, extraBold] = await fontsPromise;
-  const imageSrc = image ? await publicImageDataUri(image) : null;
+  const [imageSrc, logoSrc] = await Promise.all([
+    image ? publicImageDataUri(image) : null,
+    publicImageDataUri("/images/brand/dzign-logo-blanc-og.png"),
+  ]);
   const imageWidth = 520;
   const imageHeight = Math.min(550, Math.round(imageWidth / imageAspect));
 
@@ -81,9 +84,7 @@ export async function renderOgImage({
             textAlign: rtl ? "right" : "left",
           }}
         >
-          <div style={{ display: "flex", fontSize: 30, fontWeight: 800, color: "#ffffff", letterSpacing: 1 }}>
-            CDTA<span style={{ color: accent }}>.</span>
-          </div>
+          <img src={logoSrc} alt="" width={134} height={90} style={{ width: 134, height: 90 }} />
           <div style={{ display: "flex", flexDirection: "column", alignItems: rtl ? "flex-end" : "flex-start" }}>
             <div style={{ display: "flex", width: 72, height: 6, borderRadius: 3, background: accent, marginBottom: 28 }} />
             <Words text={title} rtl={rtl} style={{ fontSize: 58, fontWeight: 800, lineHeight: 1.15, color: "#ffffff" }} />

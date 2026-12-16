@@ -3,7 +3,7 @@ import type { Locale } from "@/i18n/config";
 import { locales } from "@/i18n/config";
 import { localeAlternates, ogLocale } from "@/lib/site";
 
-const SITE_NAME = "CDTA";
+const SITE_NAME = "DZign Studio";
 
 /**
  * Child-route `openGraph`/`twitter` objects replace the parent's instead of merging,

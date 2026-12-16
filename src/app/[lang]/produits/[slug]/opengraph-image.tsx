@@ -24,7 +24,7 @@ export async function generateImageMetadata({ params }: { params: { lang?: strin
   // Route collection at build time calls this without params.
   const known = lang && slug && isLocale(lang) && (productSlugs as string[]).includes(slug);
   const product = known ? (await getDictionary(lang)).products[slug as ProductSlug] : null;
-  const alt = product ? `${product.title} — ${product.tagline}` : "CDTA";
+  const alt = product ? `${product.title} — ${product.tagline}` : "DZign Studio";
   return [{ id: "og", alt, size: ogSize, contentType: "image/png" }];
 }
 

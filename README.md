@@ -1,4 +1,4 @@
-# CDTA — Site vitrine & catalogue
+# DZign Studio — Site vitrine & catalogue
 
 Site vitrine bilingue (FR/AR) pour la présentation et la vente de produits et services de transformation digitale en Algérie. Construit avec Next.js (App Router), TypeScript et Tailwind CSS.
 

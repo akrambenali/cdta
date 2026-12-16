@@ -24,7 +24,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     <footer className="border-t border-brand-900/8 bg-brand-950 text-white/80">
       <Container className="grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div className="sm:col-span-2 lg:col-span-1">
-          <Logo locale={locale} className="text-white [&_span:last-child]:text-white" />
+          <Logo locale={locale} onDark />
           <p className="mt-4 max-w-xs text-sm leading-6 text-white/60">{dict.footer.description}</p>
         </div>
 
@@ -89,7 +89,7 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       <div className="border-t border-white/10 py-6">
         <Container className="flex flex-col items-center justify-between gap-2 text-xs text-white/40 sm:flex-row">
           <p>
-            © {year} CDTA — {dict.footer.rights}
+            © {year} DZign Studio — {dict.footer.rights}
           </p>
         </Container>
       </div>

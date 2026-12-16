@@ -1,31 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f8f7;
-  --foreground: #0f211d;
+  --background: #f7f8f8;
+  --foreground: #002122;
 
-  --color-brand-50: #f1f6f5;
-  --color-brand-100: #dfebe8;
-  --color-brand-200: #c0d7d1;
-  --color-brand-300: #98bdb3;
-  --color-brand-400: #6a9c8f;
-  --color-brand-500: #487f71;
-  --color-brand-600: #37655a;
-  --color-brand-700: #2c5149;
-  --color-brand-800: #24423b;
-  --color-brand-900: #1c352f;
-  --color-brand-950: #0f211d;
+  --color-brand-50: #eef8f7;
+  --color-brand-100: #d5ecea;
+  --color-brand-200: #abd8d5;
+  --color-brand-300: #78bbb8;
+  --color-brand-400: #469896;
+  --color-brand-500: #287a79;
+  --color-brand-600: #176061;
+  --color-brand-700: #0d4f50;
+  --color-brand-800: #084546;
+  --color-brand-900: #053f40;
+  --color-brand-950: #002122;
 
-  --color-accent-50: #ecfdf5;
-  --color-accent-100: #d1fae5;
-  --color-accent-200: #a7f3d0;
-  --color-accent-300: #6ee7b7;
-  --color-accent-400: #34d399;
-  --color-accent-500: #10b981;
-  --color-accent-600: #059669;
-  --color-accent-700: #047857;
-  --color-accent-800: #065f46;
-  --color-accent-900: #064e3b;
+  --color-accent-50: #fff7ea;
+  --color-accent-100: #ffebc9;
+  --color-accent-200: #ffd793;
+  --color-accent-300: #ffc05a;
+  --color-accent-400: #fe9505;
+  --color-accent-500: #e07f00;
+  --color-accent-600: #b86500;
+  --color-accent-700: #934f03;
+  --color-accent-800: #783f08;
+  --color-accent-900: #64350b;
 }
 
 @theme inline {

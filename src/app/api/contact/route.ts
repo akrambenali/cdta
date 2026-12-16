@@ -37,7 +37,7 @@ async function sendEmailNotification(data: Record<string, string>) {
   if (!apiKey) return;
 
   const to = process.env.CONTACT_TO_EMAIL || SITE_CONTACT.email;
-  const from = process.env.CONTACT_FROM_EMAIL || "CDTA <onboarding@resend.dev>";
+  const from = process.env.CONTACT_FROM_EMAIL || "DZign Studio <onboarding@resend.dev>";
 
   try {
     const response = await fetch("https://api.resend.com/emails", {
