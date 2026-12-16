@@ -1,5 +1,5 @@
 export const SITE_CONTACT = {
-  email: "contact@cdta.dz",
+  email: "contact.silverligne@gmail.com",
   phoneDisplay: "+213 555 10 93 49",
   phoneHref: "+213555109349",
   whatsappNumber: "213555109349",
